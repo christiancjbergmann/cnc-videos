@@ -1,0 +1,40 @@
+{
+ "datum": "2026-12-28",
+ "veroeffentlichen_um": "09:02",
+ "posts": [
+  {
+   "nr": 1,
+   "modul": "script_it",
+   "datei": "1_ChrisNewsCorner_IT_2026-12-28.mp4",
+   "titel": "Datenleck bei Plusnet & Hackerangriff auf Vodafone UK | Top IT News 28.12.",
+   "beschreibung": "Top IT News des Tages vom 28. Dezember 2026 – zusammengefasst aus öffentlichen Quellen.\n\nWir berichten nicht selbst, sondern fassen Meldungen anderer Medien und offizieller Stellen in eigenen Worten zusammen. Kennzeichnung: FAKT = bestätigt/offizielle Quelle. Alle Angaben ohne Gewähr.\n\nDarum geht es heute:\n▸ Beim Kölner Telefon- und Internetanbieter Plusnet haben Unbekannte Kundendaten erbeutet.\n▸ Vodafone in Großbritannien hat einen Hackerangriff auf Teile seiner Systeme bestätigt.\n\nQuellen:\n[FAKT] DATENLECK – ANGRIFF AUF PLUSNET\n  • Borns IT- und Windows-Blog – Sicherheitsvorfall/Datenabfluss bei Plusnet, 27.12.2026: https://borncity.com/blog/2026/12/27/sicherheitsvorfall-datenabfluss-bei-plusnet/\n  • blogspan – Plusnet: Datendiebstahl beim Provider, Portal offline, 27.12.2026: https://www.blogspan.net/plusnet-cyberangriff-kundendaten-zugaenge-tauschen/\n[FAKT] CYBERANGRIFF – ANGRIFF AUF VODAFONE UK\n  • ms-aktuell – Vodafone Cyberangriff: Weniger als 25.000 Kunden betroffen, 27.12.2026: https://ms-aktuell.de/welt/vodafone-cyberangriff-27-12-2026/\n\n#itnews #plusnet #vodafone #datenleck #cyberangriff #itsicherheit #chrisnewscorner\n\nDanke fürs Zuschauen! Fragen oder Hinweise gern in die Kommentare – jeden Morgen gibt es hier die neuesten Meldungen.\n\nSprecherstimme: KI-generiert. Recherche und Texte werden redaktionell geprüft.\nImpressum: in der Kanalinfo von Chris News Corner",
+   "tags": [
+    "itnews",
+    "plusnet",
+    "vodafone",
+    "datenleck",
+    "cyberangriff",
+    "itsicherheit",
+    "chrisnewscorner"
+   ],
+   "url": "https://raw.githubusercontent.com/christiancjbergmann/cnc-videos/main/2026-12-28/1_ChrisNewsCorner_IT_2026-12-28.mp4"
+  },
+  {
+   "nr": 2,
+   "modul": "script_aendert",
+   "datei": "2_ChrisNewsCorner_WasAendertSich_2026-12-28.mp4",
+   "titel": "Echtzeit-Überweisung ins EU-Ausland & Kindergeld ohne Antrag | Was ändert sich? 28.12.",
+   "beschreibung": "Was ändert sich? Kurz erklärt vom 28. Dezember 2026 – zusammengefasst aus öffentlichen Quellen.\n\nWir berichten nicht selbst, sondern fassen Meldungen anderer Medien und offizieller Stellen in eigenen Worten zusammen. Kennzeichnung: FAKT = bestätigt/offizielle Quelle. Alle Angaben ohne Gewähr.\n\nDarum geht es heute:\n▸ Ab dem neunten Januar kommen Echtzeit-Überweisungen in Euro auch in EU-Ländern ohne Euro an.\n▸ Ab dem neuen Jahr gibt es Kindergeld nach und nach auch ohne Antrag.\n\nQuellen:\n[FAKT] BANK – ÜBERWEISUNG IN SEKUNDEN\n  • netzwelt – Echtzeitüberweisungen: Neue EU-Regel für Banken gilt ab Januar 2027, 08.12.2026: https://www.netzwelt.de/news/261869-echtzeitueberweisungen-neue-eu-regel-banken-gilt-ab-januar-2027-aendert-kunden.html\n  • Berliner Kurier – Echtzeitüberweisung in EU-Länder ohne Euro ab 2027, 07.12.2026: https://www.berliner-kurier.de/article/echtzeitueberweisung-eu-laender-ohne-euro-ab-2027-10673692\n  • inside digital – Neue Regeln für Überweisungen ab 2027: https://www.inside-digital.de/news/neue-regeln-fuer-ueberweisungen-ab-2027-das-aendert-sich-fuer-alle-bank-kunden\n[FAKT] FAMILIE – KINDERGELD OHNE ANTRAG\n  • Bundesregierung – Kindergeld künftig ohne Antrag, 25.09.2026: https://www.bundesregierung.de/breg-de/aktuelles/kindergeld-ohne-antrag-2412916\n  • Merkur/Echo24 – Kindergeld ohne Antrag mit Haken: Für das erste Kind müssen Eltern 2027 weiter selbst ran: https://www.echo24.de/welt/kindergeld-ohne-antrag-mit-haken-fuer-das-erste-kind-muessen-eltern-2027-weiter-selbst-ran-zr-94591871.html\n  • biallo – Kindergeld ohne Antrag: So sichern Sie sich die automatische Auszahlung ab 2027: https://www.biallo.de/soziales/news/kindergeld-ohne-antrag-so-sichern-sie-sich-die-automatische-auszahlung-ab-2027/\n\n#wasaendertsich #überweisung #bank #kindergeld #familie #2027 #chrisnewscorner\n\nDanke fürs Zuschauen! Fragen oder Hinweise gern in die Kommentare – jeden Morgen gibt es hier die neuesten Meldungen.\n\nSprecherstimme: KI-generiert. Recherche und Texte werden redaktionell geprüft.\nImpressum: in der Kanalinfo von Chris News Corner",
+   "tags": [
+    "wasaendertsich",
+    "überweisung",
+    "bank",
+    "kindergeld",
+    "familie",
+    "2027",
+    "chrisnewscorner"
+   ],
+   "url": "https://raw.githubusercontent.com/christiancjbergmann/cnc-videos/main/2026-12-28/2_ChrisNewsCorner_WasAendertSich_2026-12-28.mp4"
+  }
+ ]
+}
